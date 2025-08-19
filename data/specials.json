@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Ounce Feature — Daily Drop",
+    "desc": "Affordable ounce, updated daily. Call or text to confirm stock.",
+    "price": "From $XX / oz",
+    "fineprint": "While supplies last.",
+    "href": "https://your-dutchie-oz-url"
+  },
+  {
+    "title": "First-Time Customer Discount",
+    "desc": "New to DAZE? Enjoy 20% off your first order.",
+    "price": "Save 20%",
+    "fineprint": "One-time use only.",
+    "href": "https://your-dutchie-menu-url"
+  }
+]

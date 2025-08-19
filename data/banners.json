@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Ounce Deals in Los Angeles",
+    "desc": "Top-shelf ounces at unbeatable prices. Limited drops weekly.",
+    "cta": "Shop Ounces",
+    "image": "assets/banner-la.jpg",
+    "href": "https://your-dutchie-menu-url"
+  },
+  {
+    "title": "Long Beach Delivery",
+    "desc": "Fast delivery across Long Beach metro. Same-day available.",
+    "cta": "Order Now",
+    "image": "assets/banner-lb.jpg",
+    "href": "https://your-dutchie-menu-url"
+  },
+  {
+    "title": "Orange County Specials",
+    "desc": "Exclusive drops for OC customers. Don’t miss out!",
+    "cta": "Shop Specials",
+    "image": "assets/banner-oc.jpg",
+    "href": "https://your-dutchie-menu-url"
+  }
+]
